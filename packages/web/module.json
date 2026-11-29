@@ -1,0 +1,17 @@
+{
+	"name": "web",
+	"layer": 5,
+	"repoGroup": "web",
+	"description": "Zero-build-chain interactive Web Console for chat streaming, steer, and approvals",
+	"internalDeps": [],
+	"externalDeps": {},
+	"devDeps": {},
+	"allowNodeBuiltins": true,
+	"allowDynamicImports": false,
+	"exports": {
+		"./web": {
+			"types": "./dist/web/src/index.d.ts",
+			"import": "./dist/web/src/index.js"
+		}
+	}
+}

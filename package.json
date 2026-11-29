@@ -1,0 +1,24 @@
+{
+	"name": "agent-harness-web",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		"./web": {
+			"types": "./dist/web/src/index.d.ts",
+			"import": "./dist/web/src/index.js"
+		}
+	},
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"check:layers": "node scripts/check-layering.mjs",
+		"check": "npm run typecheck && npm run check:layers",
+		"build": "tsc",
+		"clean": "rm -rf dist"
+	},
+	"dependencies": {},
+	"devDependencies": {
+		"@types/node": "22.19.19",
+		"typescript": "5.9.3"
+	}
+}
